@@ -2,7 +2,7 @@
 
 **Licensed pharmacist and data analyst.** I turn messy operational data into decisions, using SQL and Python.
 
-[🌐 Live portfolio](https://clinton-emengini.github.io/portfolio/) · [📄 One-page summary (PDF)](Clinton_Emengini_Portfolio_Summary.pdf) · [LinkedIn](https://www.linkedin.com/in/clinton-emengini-143bba2b9) · [Email](mailto:emenginiclinton@gmail.com)
+[🌐 Live portfolio]([https://clinton-emengini.github.io/portfolio/](https://clinton-emengini.github.io/portfolio-website/)) · [📄 One-page summary (PDF)](Clinton_Emengini_Portfolio_Summary.pdf) · [LinkedIn](https://www.linkedin.com/in/clinton-emengini-143bba2b9) · [Email](mailto:emenginiclinton@gmail.com)
 
 ---
 
